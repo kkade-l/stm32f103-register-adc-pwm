@@ -1,0 +1,19 @@
+# Keil 编译产物
+Objects/
+Listings/
+DebugConfig/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lnp
+*.lst
+*.dep
+*.htm
+*.sct
+*.bak
+*.uvguix.*
+.vscode/
+*.log
